@@ -17,6 +17,8 @@ DOMAIN-KEYWORD,USPS,PayPal
 DOMAIN-KEYWORD,venmo,PayPal
 DOMAIN-SUFFIX,rakuten.com,PayPal,extended-matching
 DOMAIN-SUFFIX,remitly.com,PayPal,extended-matching
+DOMAIN-SUFFIX,tesla.com,Proxy,extended-matching
+DOMAIN-SUFFIX,teslamotors.com,Proxy,extended-matching
 
 IP-CIDR,43.153.249.33/32,Proxy,no-resolve
 IP-CIDR,43.156.223.245/32,Proxy,no-resolve

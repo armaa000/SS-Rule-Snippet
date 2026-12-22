@@ -4,11 +4,9 @@
 #IP-ASN,132203,Proxy,no-resolve
 
 [Rule]
-PROTOCOL,STUN,Proxy
 DEST-PORT,123,DIRECT
 AND,((DOMAIN-KEYWORD,cn), (DOMAIN-SUFFIX,ls.apple.com)),DIRECT
 DOMAIN-KEYWORD,duolingo,DIRECT
-DOMAIN-KEYWORD,agoda,Proxy
 DOMAIN-KEYWORD,creditkarma,PayPal
 DOMAIN-KEYWORD,equifax,PayPal
 DOMAIN-SUFFIX,olt.com,PayPal
@@ -24,21 +22,12 @@ DOMAIN-SUFFIX,teslamotors.com,Proxy,extended-matching
 IP-CIDR,43.153.249.33/32,Proxy,no-resolve
 IP-CIDR,43.156.223.245/32,Proxy,no-resolve
 IP-CIDR,101.32.104.226/32,Proxy,no-resolve
-IP-CIDR,43.132.163.0/24,Proxy,no-resolve
 
 PROCESS-NAME,/Applications/WeChat.app/*,DIRECT
 USER-AGENT,MicroMessenger*,DIRECT
-USER-AGENT,WeChat*,DIRECT
-URL-REGEX,^http:\/\/\d+\.\d+\.\d+\.\d+(:\d+)?\/mmtls\/,DIRECT
 DOMAIN-SUFFIX,wechat.com,DIRECT,extended-matching
 DOMAIN-SUFFIX,weixin.qq.com,DIRECT,extended-matching
-DOMAIN-SUFFIX,weixin.com,DIRECT,extended-matching
-DOMAIN-SUFFIX,wechatpay.com,DIRECT,extended-matching
-DOMAIN-SUFFIX,tfogc.com,DIRECT,extended-matching
-DOMAIN-SUFFIX,weixinsxy.com,DIRECT,extended-matching
 DOMAIN-SUFFIX,wechatos.net,DIRECT,extended-matching
-DOMAIN-SUFFIX,wechatlegal.net,DIRECT,extended-matching
-DOMAIN-SUFFIX,iot-tencent.com,DIRECT,extended-matching
 IP-CIDR,43.152.14.0/24,DIRECT,no-resolve
 IP-CIDR,43.152.112.0/24,DIRECT,no-resolve
 IP-CIDR,43.153.248.0/23,DIRECT,no-resolve
@@ -50,15 +39,7 @@ IP-CIDR,43.168.152.0/21,DIRECT,no-resolve
 IP-CIDR,43.174.0.0/15,DIRECT,no-resolve
 IP-CIDR,101.32.96.0/19,DIRECT,no-resolve
 
-# > Claude
-DOMAIN-SUFFIX,stripe.com,AI Suite
-DOMAIN-SUFFIX,stripe.network,AI Suite
-DOMAIN-SUFFIX,statsig.com,AI Suite
-DOMAIN-SUFFIX,statsigapi.net,AI Suite
-DOMAIN-SUFFIX,featuregates.org,AI Suite
-DOMAIN-SUFFIX,prodregistryv2.org,AI Suite
-DOMAIN-SUFFIX,beyondwickedmapping.org,AI Suite
-DOMAIN,o1158394.ingest.us.sentry.io,AI Suite
+PROTOCOL,STUN,Proxy
 
 [Host]
 63182sh7-4d7b.aws-agent.net=37f36sh0-2fd9.apt-agent.net

@@ -6,6 +6,7 @@
 [Rule]
 DEST-PORT,123,DIRECT
 AND,((DOMAIN-KEYWORD,cn), (DOMAIN-SUFFIX,ls.apple.com)),DIRECT
+DOMAIN-SUFFIX,autonavi.com,DIRECT,extended-matching
 DOMAIN-KEYWORD,duolingo,DIRECT
 DOMAIN-KEYWORD,creditkarma,PayPal
 DOMAIN-KEYWORD,equifax,PayPal
@@ -25,6 +26,7 @@ IP-CIDR,101.32.104.226/32,Proxy,no-resolve
 
 PROCESS-NAME,/Applications/WeChat.app/*,DIRECT
 USER-AGENT,MicroMessenger*,DIRECT
+PROTOCOL,STUN,REJECT
 DOMAIN-SUFFIX,wechat.com,DIRECT,extended-matching
 DOMAIN-SUFFIX,weixin.qq.com,DIRECT,extended-matching
 DOMAIN-SUFFIX,wechatos.net,DIRECT,extended-matching
@@ -38,8 +40,6 @@ IP-CIDR,43.160.144.0/20,DIRECT,no-resolve
 IP-CIDR,43.168.152.0/21,DIRECT,no-resolve
 IP-CIDR,43.174.0.0/15,DIRECT,no-resolve
 IP-CIDR,101.32.96.0/19,DIRECT,no-resolve
-
-PROTOCOL,STUN,Proxy
 
 [Host]
 63182sh7-4d7b.aws-agent.net=37f36sh0-2fd9.apt-agent.net

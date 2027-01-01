@@ -42,9 +42,9 @@ IP-CIDR,43.174.0.0/15,DIRECT,no-resolve
 IP-CIDR,101.32.96.0/19,DIRECT,no-resolve
 
 [Host]
-63182sh7-4d7b.aws-agent.net=37f36sh0-2fd9.apt-agent.net
-7d0a2gz8-7a0c.aws-agent.net=79d52gz8-a3k5.apt-agent.net
-8bf71bj0-dc2c.aws-agent.net=6b305bj0-f5x7.apt-agent.net
+63182sh7-4d7b.aws-agent.net=server:https://223.5.5.5/dns-query
+7d0a2gz8-7a0c.aws-agent.net=server:https://223.5.5.5/dns-query
+8bf71bj0-dc2c.aws-agent.net=server:https://223.5.5.5/dns-query
 
 [MITM]
 
